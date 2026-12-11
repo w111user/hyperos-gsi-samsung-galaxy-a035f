@@ -8,6 +8,8 @@
 ![HyperOS](https://img.shields.io/badge/HyperOS-1.x-orange)
 ![Status](https://img.shields.io/badge/status-experimental-red)
 
+Stopped bcz my phone is broken hehe
+
 A long-running compatibility, reverse-engineering and porting project focused on
 running **Xiaomi HyperOS 1 (Android 14)** on the **Samsung Galaxy A03
 (SM-A035F / UMS9230)**.
